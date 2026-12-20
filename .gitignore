@@ -1,0 +1,21 @@
+# Ignore the user's local source data and generated artifacts
+/data/raw/*
+!/data/raw/.gitkeep
+/data/processed/*
+!/data/processed/.gitkeep
+/outputs/*
+!/outputs/.gitkeep
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.joblib
+.DS_Store
+
+*.egg-info/
+credit_data.csv
+.env.*
+*.xls
+*.xlsx

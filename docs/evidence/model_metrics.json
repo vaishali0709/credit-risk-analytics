@@ -1,0 +1,24 @@
+{
+  "model": "logistic_regression_baseline",
+  "train_rows": 24000,
+  "test_rows": 6000,
+  "train_prevalence": 0.2212,
+  "test_prevalence": 0.2212,
+  "roc_auc": 0.7064,
+  "average_precision": 0.4919,
+  "brier_score": 0.1471,
+  "confusion_at_0_5": {
+    "tn": 4537,
+    "fp": 136,
+    "fn": 1008,
+    "tp": 319
+  },
+  "evaluation_note": "One-vintage random split; cannot establish out-of-time performance, causal effects or fairness",
+  "excluded_features": [
+    "sex_code",
+    "education_code",
+    "marriage_code",
+    "age_years",
+    "client_id"
+  ]
+}

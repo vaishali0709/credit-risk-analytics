@@ -1,0 +1,5 @@
+limit_group,customers,defaults,default_rate,default_rate_pct,small_group_caution
+Up to 50K,7676,2440,0.31787389265242316,31.79,False
+50K-100K,4822,1244,0.25798423890501865,25.8,False
+100K-200K,7880,1535,0.1947969543147208,19.48,False
+Above 200K,9622,1417,0.14726668052379963,14.73,False

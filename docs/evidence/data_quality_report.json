@@ -1,0 +1,18 @@
+{
+  "rows": 30000,
+  "columns": 25,
+  "missing_cells": 0,
+  "duplicate_ids": 0,
+  "invalid_targets": 0,
+  "nonpositive_limits": 0,
+  "nonpositive_ages": 0,
+  "negative_payment_entries": 0,
+  "undocumented_education": 345,
+  "undocumented_marriage": 54,
+  "negative_bill_entries": 3932,
+  "warnings": [
+    "345 undocumented education codes: mapped to Unknown for reporting only",
+    "54 undocumented marital codes: mapped to Unknown for reporting only",
+    "3932 negative bill amounts: preserved; may reflect credits or adjustments"
+  ]
+}

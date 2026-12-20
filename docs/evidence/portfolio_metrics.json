@@ -1,0 +1,12 @@
+{
+  "customers": 30000,
+  "defaults": 6636,
+  "default_rate_pct": 22.12,
+  "average_credit_limit_ntd": 167484.32,
+  "median_credit_limit_ntd": 140000.0,
+  "two_plus_month_delay_customers_sept": 3130,
+  "customers_with_any_2plus_delay": 8380,
+  "dataset_period": "April–September 2005; target next month (October 2005)",
+  "currency": "NTD",
+  "scope_note": "Historical consumer credit data from Taiwan. Merchant transactions and fraud or AML labels are unavailable."
+}
